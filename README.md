@@ -24,8 +24,16 @@ Oksub 把字幕做成綜藝字、效果字，配上動態，再輸出成透明�
 **所有功能都可以免費使用**，不用註冊，也沒有付費版。
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="Oksub 0.2.0 的編輯畫面：左邊是字幕樣式庫，中間是畫布，右邊是樣式參數，下面是時間軸" width="100%">
+  <img src="assets/screenshot-style.png" alt="Oksub 編輯畫面：左邊是字幕樣式庫，中間是畫布，右邊調整填色、描邊與陰影，下面是時間軸" width="100%">
+  <br><sub>從樣式庫挑一個外觀，再細調填色、描邊與陰影</sub>
 </p>
+
+<p align="center">
+  <img src="assets/screenshot-motion.png" alt="Oksub 動態庫：左邊是動態卡，中間的字正在逐字掉落，右邊調整時長、段落與曲線" width="100%">
+  <br><sub>從動態庫加上動態，整句一起動或逐字動都可以</sub>
+</p>
+
+<p align="center"><sub>畫面是開發中的 0.3.0，跟目前下載的 0.2.0 略有不同。</sub></p>
 
 ## 能做什麼
 
